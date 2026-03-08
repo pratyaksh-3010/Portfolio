@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pratyaksh | Full Stack Developer & AI Engineer</title>
+    <meta name="description" content="Portfolio of Pratyaksh — a Full Stack Developer and AI Engineer studying at VIT. Skilled in MERN stack, AWS, Python, Go, and machine learning.">
+    <meta name="keywords" content="Pratyaksh, Full Stack Developer, AI Engineer, MERN, AWS, VIT, Portfolio">
+    <meta name="author" content="Pratyaksh">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Particle canvas background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>Pratyaksh<span class="logo-bracket"> /&gt;</span>
+            </a>
+            <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul id="nav-menu" class="nav-menu">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-circle pulse-dot"></i>
+                Available for opportunities
+            </div>
+            <h1 class="hero-title">
+                Hi, I'm <span class="gradient-text">Pratyaksh</span>
+            </h1>
+            <div class="hero-subtitle-wrapper">
+                <span class="hero-subtitle-prefix">I build </span>
+                <span id="typed-text" class="typed-text"></span>
+                <span class="cursor">|</span>
+            </div>
+            <p class="hero-description">
+                3rd Year Computer Science student at <strong>VIT</strong> passionate about crafting 
+                full-stack applications and intelligent AI systems that solve real-world problems.
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">
+                    <i class="fas fa-rocket"></i>
+                    View My Work
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    <i class="fas fa-paper-plane"></i>
+                    Get In Touch
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-target="5">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Projects</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-target="8">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Technologies</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-target="2">0</span><span class="stat-plus">+</span>
+                    <span class="stat-label">Years Coding</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="code-window">
+                <div class="code-header">
+                    <div class="code-dots">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <span class="code-title">pratyaksh.js</span>
+                </div>
+                <pre class="code-body"><code><span class="code-keyword">const</span> <span class="code-var">pratyaksh</span> = {
+  <span class="code-prop">role</span>: <span class="code-string">"Full Stack Dev & AI Eng"</span>,
+  <span class="code-prop">university</span>: <span class="code-string">"VIT"</span>,
+  <span class="code-prop">skills</span>: [<span class="code-string">"MERN"</span>, <span class="code-string">"AWS"</span>, <span class="code-string">"Python"</span>, <span class="code-string">"Go"</span>],
+  <span class="code-prop">passion</span>: <span class="code-string">"Building solutions"</span>,
+  <span class="code-method">createImpact</span>() {
+    <span class="code-keyword">return</span> <span class="code-string">"🚀 Shipping code daily"</span>;
+  }
+};</code></pre>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-user"></i> About Me</span>
+                <h2 class="section-title">Passionate Developer &<br><span class="gradient-text">AI Enthusiast</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        I'm a <strong>3rd-year Computer Science student</strong> at <strong>Vellore Institute of Technology</strong>, 
+                        driven by a deep curiosity for technology and its potential to transform lives. My journey spans across 
+                        <strong>full-stack web development</strong> and <strong>artificial intelligence</strong>, where I love 
+                        turning complex problems into elegant, scalable solutions.
+                    </p>
+                    <p>
+                        From building browser extensions that promote sustainability to developing Graph Neural Networks 
+                        for healthcare — I thrive on creating technology that makes a meaningful impact. When I'm not coding, 
+                        you'll find me exploring the latest in AI research or contributing to open-source projects.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-card">
+                            <div class="highlight-icon"><i class="fas fa-code"></i></div>
+                            <div>
+                                <h4>Full Stack</h4>
+                                <p>End-to-end web applications with MERN & cloud</p>
+                            </div>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-icon"><i class="fas fa-brain"></i></div>
+                            <div>
+                                <h4>AI & ML</h4>
+                                <p>Deep learning, GNNs, and Explainable AI</p>
+                            </div>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-icon"><i class="fas fa-cloud"></i></div>
+                            <div>
+                                <h4>Cloud & DevOps</h4>
+                                <p>AWS services, CI/CD, and infrastructure</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-info-cards">
+                    <div class="info-card">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h4>Education</h4>
+                        <p>B.Tech CSE, VIT</p>
+                        <span class="info-tag">3rd Year</span>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h4>Location</h4>
+                        <p>Vellore, India</p>
+                        <span class="info-tag">Open to Remote</span>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-heart"></i>
+                        <h4>Interests</h4>
+                        <p>AI, Web Dev, Open Source</p>
+                        <span class="info-tag">Always Learning</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-tools"></i> Tech Stack</span>
+                <h2 class="section-title">Skills & <span class="gradient-text">Technologies</span></h2>
+                <p class="section-subtitle">Technologies I've been working with</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="category-title"><i class="fas fa-palette"></i> Frontend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-react"></i>
+                            <span>React.js</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-css3-alt"></i>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-js-square"></i>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title"><i class="fas fa-server"></i> Backend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-node-js"></i>
+                            <span>Node.js</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-network-wired"></i>
+                            <span>Express.js</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-golang"></i>
+                            <span>Go</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title"><i class="fas fa-database"></i> Database & Cloud</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fas fa-leaf"></i>
+                            <span>MongoDB</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-aws"></i>
+                            <span>AWS</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-docker"></i>
+                            <span>Docker</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title"><i class="fas fa-brain"></i> AI & ML</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fas fa-project-diagram"></i>
+                            <span>PyTorch</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-chart-line"></i>
+                            <span>TensorFlow</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-robot"></i>
+                            <span>Scikit-learn</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-eye"></i>
+                            <span>XAI / SHAP</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title"><i class="fas fa-microchip"></i> Systems</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fas fa-copyright"></i>
+                            <span>C</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-plus-circle"></i>
+                            <span>C++</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-linux"></i>
+                            <span>Linux</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-terminal"></i>
+                            <span>Shell</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-folder-open"></i> Portfolio</span>
+                <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                <p class="section-subtitle">A selection of projects I've built that showcase my skills</p>
+            </div>
+            <div class="projects-grid">
+
+                <!-- Project 1: EcoWise -->
+                <article class="project-card featured" id="project-ecowise">
+                    <div class="project-image">
+                        <img src="assets/ecowise.png" alt="EcoWise Chrome Extension" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="overlay-actions">
+                                <a href="#" class="overlay-btn" title="View Code"><i class="fab fa-github"></i></a>
+                                <a href="#" class="overlay-btn" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-badge">
+                            <i class="fas fa-star"></i> Featured
+                        </div>
+                        <h3 class="project-title">EcoWise</h3>
+                        <p class="project-description">
+                            A Google Chrome extension that helps users find the most eco-friendly products 
+                            available online. Analyzes product sustainability scores, carbon footprints, and 
+                            environmental impact to recommend greener alternatives.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Chrome Extension</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">REST API</span>
+                            <span class="tag">Web Scraping</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: Polypharmacy GNN -->
+                <article class="project-card" id="project-polypharmacy">
+                    <div class="project-image">
+                        <img src="assets/polypharmacy.png" alt="Polypharmacy GNN Model" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="overlay-actions">
+                                <a href="#" class="overlay-btn" title="View Code"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Polypharmacy Risk Detection</h3>
+                        <p class="project-description">
+                            A Graph Neural Network model that detects polypharmacy risks arising from 
+                            drug-drug interactions. Uses graph-based representations of drug molecules 
+                            to predict adverse interaction outcomes.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">GNN</span>
+                            <span class="tag">PyTorch</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">Healthcare AI</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3: Diabetes Detection + XAI -->
+                <article class="project-card" id="project-diabetes">
+                    <div class="project-image">
+                        <img src="assets/diabetes.png" alt="Diabetes Detection with XAI" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="overlay-actions">
+                                <a href="#" class="overlay-btn" title="View Code"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Diabetes Detection + XAI</h3>
+                        <p class="project-description">
+                            A machine learning model for diabetes prediction with Explainable AI (XAI) 
+                            integration. Uses SHAP values and feature importance analysis to provide 
+                            transparent, interpretable predictions for medical professionals.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Machine Learning</span>
+                            <span class="tag">XAI</span>
+                            <span class="tag">SHAP</span>
+                            <span class="tag">Python</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 4: Image Processor -->
+                <article class="project-card" id="project-imageprocessor">
+                    <div class="project-image">
+                        <img src="assets/imageprocessor.png" alt="Image Processor in C/C++" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="overlay-actions">
+                                <a href="#" class="overlay-btn" title="View Code"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Image Processor</h3>
+                        <p class="project-description">
+                            A high-performance image processing tool built with C and C++. Implements 
+                            various image manipulation algorithms including filters, edge detection, 
+                            color transformations, and histogram equalization from scratch.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">C</span>
+                            <span class="tag">C++</span>
+                            <span class="tag">Image Processing</span>
+                            <span class="tag">Algorithms</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 5: HotReload (Nodemon Clone) -->
+                <article class="project-card" id="project-hotreload">
+                    <div class="project-image">
+                        <img src="assets/hotreload.png" alt="HotReload - Nodemon Clone in Go" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="overlay-actions">
+                                <a href="#" class="overlay-btn" title="View Code"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">HotReload</h3>
+                        <p class="project-description">
+                            A high-performance nodemon clone built in Go. Watches project files for changes 
+                            and automatically rebuilds and restarts the development server. Features file 
+                            system watching, debouncing, and graceful process management.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Go</span>
+                            <span class="tag">CLI</span>
+                            <span class="tag">fsnotify</span>
+                            <span class="tag">Dev Tools</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-envelope"></i> Contact</span>
+                <h2 class="section-title">Let's Work <span class="gradient-text">Together</span></h2>
+                <p class="section-subtitle">Have a project in mind or just want to say hello? I'd love to hear from you!</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:pratyaksh3010@gmail.com">pratyaksh3010@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Phone</h4>
+                            <a href="tel:+918530888347">+91 8530888347</a>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Vellore, Tamil Nadu, India</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/pratyaksh3010" target="_blank" class="social-link" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/pratyaksh3010" target="_blank" class="social-link" title="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://twitter.com/pratyaksh3010" target="_blank" class="social-link" title="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        <label for="email">Your Email</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        <label for="subject">Subject</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <i class="fas fa-paper-plane"></i>
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <a href="#hero" class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>Pratyaksh<span class="logo-bracket"> /&gt;</span>
+                </a>
+                <p class="footer-text">
+                    Designed & Built with <i class="fas fa-heart heart-icon"></i> by Pratyaksh
+                </p>
+                <div class="footer-links">
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <p class="footer-copyright">
+                    &copy; 2026 Pratyaksh. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
